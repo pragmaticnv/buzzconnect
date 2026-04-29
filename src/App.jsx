@@ -16,6 +16,7 @@ import { MapView } from './pages/discovery/MapView';
 import { BrowsePage } from './pages/consumer/BrowsePage';
 import { BundleDetail } from './pages/consumer/BundleDetail';
 import { useAuth } from './hooks/useAuth';
+import BizzBot from './components/ui/BizzBot';
 
 function AppContent() {
   useAuth(); // Initialize auth listener
@@ -55,6 +56,7 @@ function AppContent() {
           }
         }} 
       />
+      <BizzBot />
     </>
   );
 }
