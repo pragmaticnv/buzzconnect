@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #2DD4BF;       /* teal/cyan */
+  --color-secondary: #6366F1;     /* indigo */
+  --color-bg: #060B18;            /* Deep navy */
+  --color-surface: #0D1525;       /* Cards/surfaces */
+  --color-text: #F1F5F9;          
+  --color-text-muted: #64748B;    
+  --color-border: #1E2D45;        
+  --color-accent: #2DD4BF;        
+}
+
+.bg-trust-gradient {
+  background-color: var(--color-bg);
+  background-image: radial-gradient(#1E2D45 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-attachment: fixed;
+}
+
+body {
+  @apply text-[var(--color-text)] font-body antialiased bg-trust-gradient;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-heading;
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
